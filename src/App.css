@@ -1,0 +1,43 @@
+
+body, #root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.buttons {
+  display: flex;
+  gap: 0;
+  flex-direction: column;
+}
+
+.memory {
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+.number-buttons{
+  display: flex;
+ 
+}
+
+.numbers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.zero-btn {
+  grid-column: 1 / span 2;
+}
+
+.operations {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-left: 10px;
+}
+
